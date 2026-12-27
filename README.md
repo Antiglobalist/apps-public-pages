@@ -2,6 +2,23 @@
 
 This repository hosts public GitHub Pages content for multiple mobile apps.
 
+## Games
+
+All games in one list, a page for each game, one privacy policy, in Russian and English.
+
+- List: `apps/index.html`, `apps/index-en.html`
+- Game: `apps/<slug>/index.html`, `apps/<slug>/index-en.html`, pictures in `apps/<slug>/assets/`
+- Policy: `apps/privacy.html`, `apps/privacy-en.html`, texts in `tools/privacy-*.html`
+- Styles: `apps/games.css`, font Nunito (OFL) in `apps/fonts/`
+
+These pages and their part of `sitemap.xml` are generated. Edit `tools/games.json`, then run:
+
+```bash
+python3 -I tools/build_games.py
+```
+
+When a game is released, set `play` or `rustore` to `true`: "Coming soon" turns into an install link.
+
 ## Candy Crush
 
 ### Page Files

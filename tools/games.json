@@ -1,0 +1,195 @@
+{
+  "updated": "2026-12-27",
+  "games": [
+    {
+      "slug": "glowmoss", "package": "com.antik.glowmoss", "play": false, "rustore": false, "color": "#2b1b63", "text": "#fbf6ff",
+      "ru": {
+        "name": "Glowmoss", "title": "Glowmoss: три в ряд в ночном саду для Android",
+        "description": "Glowmoss — игра три в ряд для Android про светящийся ночной сад. 600 уровней, фонари и лесные жители. Бесплатно, работает без интернета.",
+        "line": "Три в ряд в ночном саду, где снова зажигают свет",
+        "lead": "Свет в лесном саду погас. Собирайте светящиеся ростки, зажигайте фонари вдоль тропинки и возвращайте жителей домой. Дорогу показывает светлячок.",
+        "points": [["Сад светлеет с каждой победой", "Уровень пройден — на тропинке загорается ещё один огонёк. Пройденный путь видно сразу, стоит открыть карту."], ["600 уровней и дальше без конца", "30 глав, новые препятствия появляются до самых поздних уровней. После кампании игра собирает поля сама."], ["Четыре помощника", "Звездопад, фонарь, ветерок и вихрь выручают, когда ходов почти не осталось."]],
+        "shots": ["Поле с лотосом и желудями, осталось 18 ходов", "Тропинка сада с пройденными уровнями", "Главный экран со светлячком", "Поле со льдом и лесными венками", "Другой участок ночного сада"]
+      },
+      "en": {
+        "name": "Glowmoss", "title": "Glowmoss: Garden Match 3 Game for Android",
+        "description": "Glowmoss is a match 3 game for Android set in a glowing night garden. 600 levels, lanterns and forest friends. Free to play and works offline.",
+        "line": "Match 3 in a night garden that needs its light back",
+        "lead": "The lights in the forest garden have gone out. Match glowing sprouts, light the lanterns along the path and bring the residents home. A firefly shows the way.",
+        "points": [["Every win lights the garden", "Finish a level and one more light comes on along the path. Open the map and you see how far you have come."], ["600 levels, then no end", "30 chapters, with new obstacles arriving well into the campaign. After that the game builds new boards itself."], ["Four helpers", "Starfall, lantern, breeze and whirlwind save you when moves run low."]],
+        "shots": ["A board with a lotus and acorns, 18 moves left", "The garden path with finished levels", "Home screen with the firefly", "A board with ice and forest wreaths", "Another part of the night garden"]
+      }
+    },
+    {
+      "slug": "purlkins", "package": "com.antik.purlkins", "play": false, "rustore": false, "color": "#f6b3a4", "text": "#4b1a1a",
+      "ru": {
+        "name": "Purlkins", "title": "Purlkins: вязание и три в ряд для Android",
+        "description": "Purlkins — три в ряд про мастерскую вязаных игрушек. 800 уровней и полка из 36 зверят, связанных ряд за рядом. Бесплатно, без интернета.",
+        "line": "Проходите уровни и вяжите зверят ряд за рядом",
+        "lead": "За уровни вы получаете звёзды, а звёзды превращаются в пряжу. Лис, кит, снеговик и пончик растут на спицах у вас на глазах и занимают место на полке.",
+        "points": [["Игрушка растёт на спицах", "Нажмите «Вязать», и на лисе появится ещё один ряд. Половина хвоста сегодня, уши завтра."], ["36 игрушек на полке", "Готовые зверята живут в мастерской и раз в день приносят монеты."], ["800 уровней на лоскутном одеяле", "Каждый уровень — лоскут. На поле мешают молнии, клубки, катушки и матрёшки."]],
+        "shots": ["Мастерская: на спицах лис Рыжик", "Поле с молнией и вязаными зверятами", "Мастерская: на спицах пончик", "Поле с клубками и матрёшками", "Лоскутное одеяло с уровнями"]
+      },
+      "en": {
+        "name": "Purlkins", "title": "Purlkins: Knitting Match 3 Game for Android",
+        "description": "Purlkins is a match 3 game about a workshop of knitted toys. 800 levels and a shelf of 36 toys you knit row by row. Free to play, works offline.",
+        "line": "Clear levels and knit little animals row by row",
+        "lead": "Levels give you stars, and stars become yarn. A fox, a whale, a snowman and a doughnut grow on the needles in front of you and take their place on the shelf.",
+        "points": [["Toys grow on the needles", "Tap Knit and the fox gets another row. Half a tail today, ears tomorrow."], ["36 toys on the shelf", "Finished toys live in the workshop and bring you coins once a day."], ["800 levels on a quilt", "Every level is a patch. Zippers, yarn balls, spools and nesting dolls get in the way."]],
+        "shots": ["The workshop with Rusty the fox on the needles", "A board with a zipper and knitted animals", "The workshop with a doughnut on the needles", "A board with yarn balls and nesting dolls", "The quilt of levels"]
+      }
+    },
+    {
+      "slug": "lantern-bites", "package": "com.antik.lanternbites", "play": false, "rustore": false, "color": "#8a3524", "text": "#fff4e4",
+      "ru": {
+        "name": "Lantern Bites", "title": "Lantern Bites: три в ряд про еду для Android",
+        "description": "Lantern Bites — три в ряд про ночной рынок уличной еды. Кормите гостей и отстройте улицу из 30 лавок. 600 уровней, бесплатно, без интернета.",
+        "line": "Кормите гостей и отстройте ночной рынок",
+        "lead": "Вы стоите за прилавком. Гости ждут суши, пельмени и онигири, вы собираете заказ на поле. На заработанные звёзды улица оживает: сначала навес, потом фонари, потом вся лавка.",
+        "points": [["Гости с характером", "Лягушка, лис, медведь и енот заказывают разное. Восемь постоянных гостей со временем рассказывают свои истории."], ["Улица из 30 лавок", "150 построек: прилавки, навесы, вывески, фонари. Готовая лавка становится фоном следующих уровней."], ["600 уровней и дальше без конца", "Кастрюли, пароварки и лента с едой меняют правила поля."]],
+        "shots": ["Лавка «Золотая рыбка» на ночном рынке", "Лягушка и медведь ждут заказ", "Лавка с дынными булочками", "Лис и енот у прилавка, на поле лента с едой", "Смена закрыта: три звезды"]
+      },
+      "en": {
+        "name": "Lantern Bites", "title": "Lantern Bites: Cooking Match 3 for Android",
+        "description": "Lantern Bites is a match 3 game about a street food night market. Serve guests and rebuild 30 stalls. 600 levels, free to play, works offline.",
+        "line": "Serve the guests and rebuild the night market",
+        "lead": "You are behind the counter. Guests want sushi, dumplings and rice balls, and you collect each order on the board. Your stars bring the street to life: an awning, then lanterns, then the whole stall.",
+        "points": [["Guests with character", "A frog, a fox, a bear and a raccoon all order differently. Eight regulars share their stories over time."], ["A street of 30 stalls", "150 things to build: counters, awnings, signs, lanterns. A finished stall becomes the backdrop of the next levels."], ["600 levels, then no end", "Pots, steamers and a food belt change the rules of the board."]],
+        "shots": ["The Golden fish stall at the night market", "A frog and a bear wait for their order", "The Melon buns stall", "A fox and a raccoon at the counter, a food belt on the board", "A great shift: three stars"]
+      }
+    },
+    {
+      "slug": "poolaballoo", "package": "com.antik.poolaballoo", "play": false, "rustore": false, "color": "#8fd6f5", "text": "#0b3557",
+      "ru": {
+        "name": "Poolaballoo", "title": "Poolaballoo: слияние мячей на плоту для Android",
+        "description": "Poolaballoo — аркада для Android: бросайте мячи на плот, соединяйте одинаковые и держите равновесие. 500 заданий, бесплатно, без интернета.",
+        "line": "Соединяйте мячи и не переверните плот",
+        "lead": "Чайка держит мяч над надувным плотом. Отпустите его, и два одинаковых сольются в один побольше. Плот при этом кренится, а всё, что скатилось в воду, стоит вам спасательного круга.",
+        "points": [["Плот качается по-настоящему", "Тяжёлый мяч у борта наклоняет плот, и остальные катятся за ним. Каждый бросок меняет равновесие."], ["От стеклянного шарика до пляжного мяча", "Одиннадцать мячей. Дойти до самого большого — уже событие."], ["Три способа играть", "Заплыв на рекорд, один общий заплыв дня для всех и курс из 500 коротких заданий."]],
+        "shots": ["Плот накренился под шаром для боулинга", "Главный экран с мячами на плоту", "Задание: собрать теннисные мячи", "Лавка с двенадцатью плотами", "Альбом мячей"]
+      },
+      "en": {
+        "name": "Poolaballoo", "title": "Poolaballoo: Merge Balls Game for Android",
+        "description": "Poolaballoo is a merge game for Android: drop balls on a raft, join the same ones and keep your balance. 500 challenges, free, works offline.",
+        "line": "Merge the balls and keep the raft upright",
+        "lead": "A seagull holds a ball over an inflatable raft. Let go, and two of a kind merge into a bigger one. The raft tilts as you play, and anything that rolls into the water costs you a lifebuoy.",
+        "points": [["The raft really rocks", "A heavy ball near the edge tips the raft and the rest roll after it. Every drop shifts the balance."], ["From a marble to a beach ball", "Eleven balls in all. Reaching the biggest one is an event."], ["Three ways to play", "A run for the record, one daily run shared by everyone, and a course of 500 short challenges."]],
+        "shots": ["The raft tilts under a bowling ball", "Home screen with balls on the raft", "A challenge: collect tennis balls", "The shop with twelve rafts", "The ball album"]
+      }
+    },
+    {
+      "slug": "pawsprout", "package": "com.antik.pawsprout", "play": false, "rustore": false, "color": "#bfe08f", "text": "#243d0e",
+      "ru": {
+        "name": "Pawsprout", "title": "Pawsprout: ферма, собака и три в ряд для Android",
+        "description": "Pawsprout — три в ряд про огород и верную собаку. Каждая победа поливает грядку, двор растёт на глазах. 600 уровней, бесплатно, без интернета.",
+        "line": "Три в ряд, огород и собака, которая помогает",
+        "lead": "Каждая победа — один шаг во дворе. Собака приносит лейку, росток подрастает, через несколько уровней вы собираете урожай и выбираете, что посадить дальше.",
+        "points": [["Ростки зреют прямо на поле", "Особые фишки не взрываются сразу. Сорвите росток сейчас или дождитесь спелого: он сильнее."], ["Собака учится вместе с вами", "Собирайте урожай, и она поможет на поле. Каждые 50 уровней она выучивает новый трюк."], ["Двор для каждого времени года", "Огород, сад с домиком на дереве, пруд с мельницей, зимняя теплица. Новый участок открывается каждые 100 уровней."]],
+        "shots": ["Двор с грядками и собакой", "Поле с овощами, собака готова помочь", "Участок с мельницей и прудом", "Зимний участок с теплицей", "Летний сад с домиком на дереве"]
+      },
+      "en": {
+        "name": "Pawsprout", "title": "Pawsprout: Farm & Dog Match 3 for Android",
+        "description": "Pawsprout is a match 3 game about a garden and a loyal dog. Every win waters a bed and the yard grows. 600 levels, free to play, works offline.",
+        "line": "Match 3, a garden and a dog who helps out",
+        "lead": "Every win is one step in the yard. The dog brings the watering can, the sprout grows, and a few levels later you gather the harvest and choose what to plant next.",
+        "points": [["Sprouts ripen on the board", "Special pieces do not burst at once. Pick a sprout now or wait until it is ripe and stronger."], ["The dog learns with you", "Gather crops and the dog helps on the board. Every 50 levels brings a new trick."], ["A yard for every season", "Vegetable beds, an orchard with a treehouse, a pond with a mill, a winter greenhouse. A new plot opens every 100 levels."]],
+        "shots": ["The yard with garden beds and the dog", "A board of vegetables, the dog ready to help", "The plot with a mill and a pond", "The winter plot with a greenhouse", "The summer orchard with a treehouse"]
+      }
+    },
+    {
+      "slug": "socket-13", "package": "com.antik.garage", "play": false, "rustore": false, "color": "#24302f", "text": "#fff3df",
+      "ru": {
+        "name": "Ключ на 13", "title": "Ключ на 13: игра про болты, гайки и машины, Android",
+        "description": "«Ключ на 13» — головоломка для Android: откручивайте болты в верном порядке и восстановите 12 старых машин. 630 узлов, без интернета.",
+        "line": "Откручивайте болты и возвращайте старые машины на ход",
+        "lead": "В гараже стоит ржавый фургон. Узел держат болты разных размеров, а в руке одна головка, и менять её можно считаное число раз. Найдите порядок, достаньте деталь, и машина изменится.",
+        "points": [["Думать приходится про порядок", "Какой болт первым, какую головку взять, что закрывает доступ. Подсказка и отмена есть, спешить никто не заставляет."], ["12 машин, от ржавчины до краски", "Мойка, голый металл, грунт, краска, стёкла, хром, фары. Цвет выбираете вы."], ["630 узлов и 19 правил", "Клеммы, ремни, ржавые гайки, инструмент на выбор. Новое правило приходит, когда прежнее уже понятно."]],
+        "shots": ["Восстановленный «Стриж» и палитра красок", "Узел руля: выбрать один инструмент из двух", "Ржавая «Рысь» в начале ремонта", "Раздатка и пять головок", "«Кедр» в грунте, готово 30 узлов из 50"]
+      },
+      "en": {
+        "name": "Socket 13", "title": "Socket 13: Nuts & Bolts Puzzle for Android",
+        "description": "Socket 13 is a nuts and bolts puzzle for Android: undo the bolts in the right order and restore 12 old cars. 630 units, free, works offline.",
+        "line": "Undo the bolts and put old cars back on the road",
+        "lead": "A rusty van stands in the garage. Bolts of different sizes hold each unit, you have one socket in hand, and only so many changes. Find the order, pull the part, and the car changes.",
+        "points": [["It is all about the order", "Which bolt goes first, which socket to take, what blocks the way. There are hints and undo, and no clock."], ["12 cars, from rust to paint", "Wash, bare metal, primer, paint, glass, chrome, headlights. You choose the color."], ["630 units and 19 rules", "Terminals, belts, rusty nuts, a choice of tools. A new rule arrives once the last one makes sense."]],
+        "shots": ["The restored Strizh and the paint palette", "A steering unit: choose one tool of two", "The rusty Rys before the repair", "A transfer case and five sockets", "The Kedr in primer, 30 of 50 units done"]
+      }
+    },
+    {
+      "slug": "cupbloom", "package": "com.antik.cupbloom", "play": false, "rustore": false, "color": "#f4c167", "text": "#1d3568",
+      "ru": {
+        "name": "Cupbloom", "title": "Cupbloom: роспись посуды и головоломка для Android",
+        "description": "Cupbloom — головоломка про мастерскую фарфора: собирайте изразцы по три, расписывайте чашки и дарите близким. 780 уровней, без интернета.",
+        "line": "Собирайте изразцы и расписывайте фарфор своими руками",
+        "lead": "Собирайте тройки одинаковых изразцов, и на круге вырастает белая чашка. Дальше кисть у вас: цвета, узоры, золото. Готовую вещь ждёт тот, для кого вы её расписали.",
+        "points": [["Каждая вещь — ваша", "Полосы, цветы, птицы, глазурь и позолота ложатся туда, куда вы их поставили. Двух одинаковых чайников не бывает."], ["Обжиг, письмо, буфет", "Вещь отправляется в печь, получатель присылает письмо, а сервиз занимает полку."], ["780 уровней без спешки", "Нет ни таймера, ни жизней. 10 сервизов по 6 вещей, а в воскресенье накрывается общий стол."]],
+        "shots": ["Роспись чайника: краски и узоры", "Поле изразцов, уровень 59", "Буфет с садовым сервизом", "Чаша с глазурью и позолотой", "Воскресный стол из своих вещей"]
+      },
+      "en": {
+        "name": "Cupbloom", "title": "Cupbloom: Pottery Tile Match for Android",
+        "description": "Cupbloom is a tile matching game about a porcelain workshop: match three tiles, paint cups and give them away. 780 levels, free, works offline.",
+        "line": "Match the tiles and paint the porcelain yourself",
+        "lead": "Match three of the same tile and a white cup takes shape on the wheel. Then the brush is yours: colors, patterns, gold. Someone is waiting for the piece you painted for them.",
+        "points": [["Every piece is yours", "Bands, flowers, birds, glaze and gilding land where you put them. No two teapots are the same."], ["Kiln, letter, cabinet", "The piece goes into the kiln, its new owner writes back, and the set takes its shelf."], ["780 levels, no rush", "No timer and no lives. Ten sets of six pieces, and a shared table on Sundays."]],
+        "shots": ["Painting a teapot: colors and patterns", "The tile board, level 59", "The cabinet with the garden set", "A bowl with glaze and gold", "A Sunday table of your own pieces"]
+      }
+    },
+    {
+      "slug": "dollwick", "package": "com.antik.dollwick", "play": false, "rustore": false, "color": "#e98a92", "text": "#3d0f1c",
+      "ru": {
+        "name": "Dollwick", "title": "Dollwick: кукольный домик и три в ряд для Android",
+        "description": "Dollwick — три в ряд про старый кукольный домик. Распаковывайте мебель и обставьте 16 комнат на свой вкус. 800 уровней, бесплатно, без интернета.",
+        "line": "Распаковывайте мебель и обставьте старый кукольный домик",
+        "lead": "Домик долго стоял пустым. На поле стоят перевязанные коробки: снимите ленты, и мебель уедет в комнату. За звёзды вы выбираете обои, лампы и кресла. В готовую комнату кто-нибудь заселяется.",
+        "points": [["16 комнат в разрезе", "Детская, кухня, обсерватория, бальный зал. Дом видно целиком, этаж за этажом."], ["Три варианта каждой вещи", "432 предмета. Выбрали одно, передумали — поменяйте, это бесплатно."], ["800 уровней", "Коробка едет по стрелке и по пути помогает другим. Чем дальше, тем хитрее они стоят."]],
+        "shots": ["Детская и кухня в домике", "Поле с плюшевыми мишками и ключами", "Музыкальная комната и швейная", "Поле с деревянными рамками", "Фасад дома: каждый уровень — окно"]
+      },
+      "en": {
+        "name": "Dollwick", "title": "Dollwick: Dollhouse Match 3 Game for Android",
+        "description": "Dollwick is a match 3 game about an old dollhouse. Unpack furniture and furnish 16 rooms your way. 800 levels, free to play, works offline.",
+        "line": "Unpack the furniture and fill an old dollhouse",
+        "lead": "The house stood empty for a long time. Boxes tied with ribbon stand on the board: undo the ribbons and the furniture rolls off to its room. Your stars buy wallpaper, lamps and armchairs. Someone moves into every finished room.",
+        "points": [["16 rooms, open to view", "A nursery, a kitchen, an observatory, a ballroom. You see the whole house, floor by floor."], ["Three versions of everything", "432 items. Changed your mind? Swap it, it costs nothing."], ["800 levels", "A box follows its arrow and helps others on the way. The further you get, the trickier they stand."]],
+        "shots": ["The nursery and the kitchen", "A board with teddy bears and keys", "The music room and the sewing room", "A board with wooden frames", "The house front: every level is a window"]
+      }
+    },
+    {
+      "slug": "quiet-lure", "package": "com.antik.quietlure", "play": false, "rustore": false, "color": "#0f3a52", "text": "#fdf2dc",
+      "ru": {
+        "name": "Тихая проводка", "title": "Тихая проводка: спокойная рыбалка для Android",
+        "description": "«Тихая проводка» — рыбалка одним пальцем для Android. 8 водоёмов, 28 видов рыб и 480 выездов. Бесплатно, работает без интернета.",
+        "line": "Рыбалка одним пальцем, без суеты",
+        "lead": "Ведите приманку под водой: вода живёт, пока снасть движется. На трёх крючках растёт улов, на катушке тает леска. Взять ещё одну рыбу или успеть к лодке — решаете вы.",
+        "points": [["У каждой рыбы свои повадки", "Щука берёт рыбу прямо с крючка, налим выходит ночью, сом забирает последнюю в связке. Всего 28 видов и 8 именных рыб."], ["Восемь разных водоёмов", "Горная река, чёрная топь, ночной плёс, белый лёд. Везде своя вода, своё дно и своё правило."], ["Лодку чините сами", "Улов идёт на краску, снасти и новую лодку. Всего их четыре."]],
+        "shots": ["Поклёвка на горной реке", "Стена трофеев: 13 видов из 28", "Щука у коряги на рассвете", "Причал со старой лодкой", "Карта водоёмов"]
+      },
+      "en": {
+        "name": "Quiet Lure", "title": "Quiet Lure: Calm Fishing Game for Android",
+        "description": "Quiet Lure is a one-finger fishing game for Android. 8 waters, 28 kinds of fish and 480 trips. Free to play and works offline.",
+        "line": "One-finger fishing with no hurry",
+        "lead": "Guide the lure under the water: the water moves only while the lure does. Three hooks fill up while the line runs out. Take one more fish or get back to the boat? You decide.",
+        "points": [["Every fish has its habits", "Pike take a fish right off the hook, burbot come out at night, catfish grab the last one on the line. 28 kinds and 8 legends."], ["Eight different waters", "A mountain river, a black marsh, a night backwater, white ice. Each has its own water, bottom and rule."], ["Fix up your own boat", "The catch pays for paint, tackle and a new boat. There are four of them."]],
+        "shots": ["A bite on the mountain river", "The trophy wall: 13 kinds of 28", "A pike by a snag at dawn", "The dock with an old boat", "The map of waters"]
+      }
+    },
+    {
+      "slug": "candlaroo", "package": "com.antik.candlaroo", "play": false, "rustore": false, "color": "#f3a683", "text": "#4a1836",
+      "ru": {
+        "name": "Тёплый вечер", "title": "Тёплый вечер: сортировка воска и свечи для Android",
+        "description": "«Тёплый вечер» — уютная сортировка воска для Android: разливайте цвета, делайте свои свечи и осветите старый дом. 667 уровней, без интернета.",
+        "line": "Разливайте цветной воск и наполняйте дом светом",
+        "lead": "Переливайте воск, пока в баночке не останется один цвет. Она загорится и согреет соседние. Из собранного воска получается ваша свеча, а её свет оживляет ещё один уголок дома.",
+        "points": [["48 свечей, сделанных вами", "Слой за слоем, потом украшение: цветы, узор, сухоцветы. Готовая свеча остаётся в комнате."], ["Семь комнат и кот Фитилёк", "Столовая, спальня, чердак, зимний двор. Кот ходит за вами из комнаты в комнату."], ["667 уровней сортировки", "Иней тает от соседнего огня, тёмные полки освещает зажжённая баночка. Таймера нет."]],
+        "shots": ["Столовая со свечами", "Уровень 641: баночки с инеем", "Свеча из трёх слоёв", "Зимний двор в огнях", "Крыльцо и фонарики для соседей"]
+      },
+      "en": {
+        "name": "Candlaroo", "title": "Candlaroo: Candle Color Sort Game for Android",
+        "description": "Candlaroo is a cozy color sort game for Android: pour wax, make your own candles and light up an old house. 667 levels, free, works offline.",
+        "line": "Pour colored wax and fill a house with light",
+        "lead": "Pour the wax until each jar holds one color. It lights up and warms its neighbors. The wax you collect becomes your own candle, and its light wakes another corner of the house.",
+        "points": [["48 candles made by you", "Layer by layer, then the decoration: flowers, patterns, dried petals. The finished candle stays in the room."], ["Seven rooms and a cat", "A dining room, a bedroom, an attic, a winter yard. The cat follows you from room to room."], ["667 sorting levels", "Frost melts next to a flame, a lit jar shows what is on dark shelves. There is no timer."]],
+        "shots": ["The dining room with candles", "Level 641: jars with frost", "A candle of three layers", "The winter yard full of lights", "The porch and lanterns for the neighbors"]
+      }
+    }
+  ]
+}
