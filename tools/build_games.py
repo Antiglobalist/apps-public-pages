@@ -178,8 +178,11 @@ def policy(lang):
     mail = re.search(r"mailto:([^\"]+)", old).group(1)
     owner = re.search(r"(?:Data controller|Оператор[^:<]*|Владелец[^:<]*|Контролер[^:<]*|Контролёр[^:<]*):\s*(?:<[^>]+>)?\s*([^<\n]+)", old).group(1).strip()
     listed = ", ".join(escape(g[lang]["name"]) for g in games)
+    y, m, d = map(int, data["updated"].split("-"))
+    months = {"ru": "января февраля марта апреля мая июня июля августа сентября октября ноября декабря", "en": "January February March April May June July August September October November December"}[lang].split()
+    day = f"{d} {months[m - 1]} {y} года" if lang == "ru" else f"{months[m - 1]} {d}, {y}"
     body = (root / f"tools/privacy-{lang}.html").read_text()
-    for key, value in (("GAMES", listed), ("OWNER", owner), ("MAIL", f'<a href="mailto:{mail}">{mail}</a>'), ("DATE", data["updated"])): body = body.replace("{{" + key + "}}", value)
+    for key, value in (("GAMES", listed), ("OWNER", owner), ("MAIL", f'<a href="mailto:{mail}">{mail}</a>'), ("DATE", day)): body = body.replace("{{" + key + "}}", value)
     title = {"ru": "Политика конфиденциальности игр | Antik Apps", "en": "Privacy Policy for Our Games | Antik Apps"}[lang]
     text = {"ru": "Какие данные обрабатывают игры Antik Apps для Android, зачем, какие сервисы рекламы и аналитики в них есть и как отказаться.", "en": "What data Antik Apps games for Android process and why, which ad and analytics services they include, and how to opt out."}[lang]
     here = f"{base}apps/{name}"
