@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "games": [
     {
       "slug": "glowmoss", "package": "com.antik.glowmoss", "play": false, "rustore": false, "color": "#2b1b63", "text": "#fbf6ff",
