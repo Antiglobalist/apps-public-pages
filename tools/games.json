@@ -190,6 +190,25 @@
         "points": [["48 candles made by you", "Layer by layer, then the decoration: flowers, patterns, dried petals. The finished candle stays in the room."], ["Seven rooms and a cat", "A dining room, a bedroom, an attic, a winter yard. The cat follows you from room to room."], ["667 sorting levels", "Frost melts next to a flame, a lit jar shows what is on dark shelves. There is no timer."]],
         "shots": ["The dining room with candles", "Level 641: jars with frost", "A candle of three layers", "The winter yard full of lights", "The porch and lanterns for the neighbors"]
       }
+    },
+    {
+      "slug": "oasikins", "package": "com.antik.oasikins", "play": false, "rustore": false, "color": "#f2c078", "text": "#4a2410",
+      "ru": {
+        "name": "Пустыня цветёт", "title": "Пустыня цветёт: логическая головоломка для Android",
+        "description": "«Пустыня цветёт» — спокойная логическая головоломка для Android: открывайте родники и оживляйте пустыню. 624 поля, 28 зверей, без интернета.",
+        "line": "Открывайте родники и ведите караван по цветущей пустыне",
+        "lead": "На каждом участке один родник, и ни один не стоит на пути чужой воды. У поля всегда один ответ, и до него можно дойти рассуждением, не гадая. Верные родники пускают ручьи, и песок покрывается цветами.",
+        "points": [["624 поля и 10 правил воды", "Желоба поворачивают ручьи, колодцы прячут тайный ход, жара сушит воду. Потом идут новые поля, без конца."], ["Ваша зелёная дорога", "Каждое решённое поле остаётся на карте. Вы сажаете пальмы и лаванду, а к воде приходят 28 зверей."], ["Думать можно не спеша", "Таймера и жизней нет. Подсказка объясняет причину, а не просто даёт ответ. Каждый день ждёт новое поле."]],
+        "shots": ["Карта с ручьями и караваном", "Поле 50 с открытыми родниками", "Решённое поле расцвело", "Звери, которые пришли к воде", "Открытка поля дня"]
+      },
+      "en": {
+        "name": "Oasikins", "title": "Oasikins: Water Logic Puzzle Game for Android",
+        "description": "Oasikins is a calm water logic puzzle for Android: open springs and bring a desert to life. 624 fields, 28 animals, free, works offline.",
+        "line": "Open springs and lead a caravan across a blooming desert",
+        "lead": "One spring for each patch, and no spring in the stream of another. Each field has one answer, and you can always reach it by thinking, without guessing. The right springs send streams out, and flowers cover the sand.",
+        "points": [["624 fields and 10 water rules", "Channels turn the streams, wells hide secret passages, heat dries the water. After that come new fields without end."], ["Your own green road", "Every solved field stays on the map. You plant palms and lavender, and 28 animals come to the water."], ["Take your time", "There is no timer and there are no lives. A hint explains the reason, not just the answer. A new field comes every day."]],
+        "shots": ["The map with streams and the caravan", "Field 50 with open springs", "A solved field in bloom", "Animals that came to the water", "The card of the daily field"]
+      }
     }
   ]
 }
