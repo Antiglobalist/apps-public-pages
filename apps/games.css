@@ -57,6 +57,7 @@ h1, h2 { font-weight: 1000; letter-spacing: -.015em; line-height: 1.04; text-wra
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 40px 64px; padding: 24px var(--edge) 0; max-width: 1480px; margin: 0 auto; }
 .hero .say { padding-bottom: 72px; align-self: center; }
 .hero h1 { font-size: clamp(46px, 7.4vw, 108px); margin: 22px 0 14px; overflow-wrap: break-word; }
+.hero h1.long { font-size: clamp(40px, 5.6vw, 84px); }
 .hero .line { font-size: clamp(22px, 2.2vw, 30px); font-weight: 800; line-height: 1.25; margin-bottom: 18px; max-width: 22em; }
 .hero p { max-width: 34em; }
 .hero .stores { margin-top: 28px; }

@@ -140,6 +140,7 @@ def listing(lang):
 
 def page(g, lang):
     t, x, slug = T[lang], g[lang], g["slug"]
+    long = ' class="long"' if re.search("[а-яё]{11}", x["name"].lower()) else ""
     here, cover = url(lang, slug), f'{base}apps/{slug}/assets/cover-{lang}.jpg'
     ld = {"@context": "https://schema.org", "@type": ["MobileApplication", "VideoGame"], "name": x["name"], "description": x["description"], "url": here, "image": cover,
           "screenshot": [f"{base}apps/{slug}/assets/{lang}-{n}.webp" for n in range(1, 6)], "operatingSystem": "Android 8.1+", "applicationCategory": "GameApplication", "gamePlatform": "Android",
@@ -152,7 +153,7 @@ def page(g, lang):
     out += f'''<main class="hero">
 <div class="say">
 <img class="icon" src="assets/icon.webp" width="128" height="128" alt="">
-<h1>{escape(x["name"])}</h1>
+<h1{long}>{escape(x["name"])}</h1>
 <p class="line">{escape(x["line"])}</p>
 <p>{escape(x["lead"])}</p>
 {stores(g, lang)}

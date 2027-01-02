@@ -209,6 +209,25 @@
         "points": [["624 fields and 10 water rules", "Channels turn the streams, wells hide secret passages, heat dries the water. After that come new fields without end."], ["Your own green road", "Every solved field stays on the map. You plant palms and lavender, and 28 animals come to the water."], ["Take your time", "There is no timer and there are no lives. A hint explains the reason, not just the answer. A new field comes every day."]],
         "shots": ["The map with streams and the caravan", "Field 50 with open springs", "A solved field in bloom", "Animals that came to the water", "The card of the daily field"]
       }
+    },
+    {
+      "slug": "peekotel", "package": "com.antik.peekotel", "play": false, "rustore": false, "color": "#e9b65a", "text": "#3a1747",
+      "ru": {
+        "name": "Притворщики", "title": "Притворщики: игра «найди отличия» для Android",
+        "description": "«Притворщики» — спокойная игра «найди отличия» для Android: запомните комнату, погасите свет и найдите мохнатого гостя. 1800 этажей, без интернета.",
+        "line": "Гасите свет и ищите вещь, которая только притворяется",
+        "lead": "Осмотрите номер отеля и погасите свет. Когда он загорится, что-то изменится: лампа, которой не было, или торт в галстуке-бабочке. Это мохнатый притворщик. Найдите его, и он разыграет сценку и поселится у вас.",
+        "points": [["1800 этажей, 21 вид отличий", "Вещи меняются местами, наклоняются, парят и теряют тень. Этажи понемногу становятся хитрее, а потом идут смены без конца."], ["Отель, который оживает", "30 гостей выбирают окна. Вы вешаете шторы, стелите коврики и расставляете вещи, а гости гуляют, спят и мечтают."], ["Без спешки", "Таймера и жизней нет. Ошиблись — посмотрите ещё раз. Каждый день ждёт особая смена."]],
+        "shots": ["Отель, у дверей которого ждёт новый гость", "Комната, которую нужно запомнить", "Найденный притворщик разыгрывает сценку", "Номер лиса с вещами и шторами", "Отель, где почти все окна заняты"]
+      },
+      "en": {
+        "name": "Peekotel", "title": "Peekotel: Spot the Difference Game for Android",
+        "description": "Peekotel is a calm spot the difference game for Android: remember the room, turn off the light and find the furry guest. 1,800 floors, works offline.",
+        "line": "Turn off the light and find the thing that only pretends",
+        "lead": "Look around a hotel room and turn off the light. When it comes back, something is different: a lamp that was never there, or a cake in a bow tie. It is a furry pretender. Find it, and it puts on a little show and moves into your hotel.",
+        "points": [["1,800 floors, 21 kinds of changes", "Things swap, tilt, float and lose their shadow. Floors grow trickier little by little, then come endless shifts."], ["A hotel that comes to life", "30 guests choose their windows. You hang curtains, lay rugs and place furniture, while they walk about, nap and dream."], ["No rush", "There is no timer and there are no lives. A wrong guess only means another look. A special shift comes every day."]],
+        "shots": ["The hotel with a new guest at the door", "A room to remember", "A found pretender puts on a show", "The fox’s room with furniture and curtains", "A hotel with almost every window taken"]
+      }
     }
   ]
 }
