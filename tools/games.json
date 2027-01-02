@@ -2,18 +2,18 @@
   "updated": "2027-01-02",
   "games": [
     {
-      "slug": "glowmoss", "package": "com.antik.glowmoss", "play": false, "rustore": false, "color": "#2b1b63", "text": "#fbf6ff",
+      "slug": "lampimoss", "package": "com.antik.glowmoss", "play": false, "rustore": false, "color": "#2b1b63", "text": "#fbf6ff",
       "ru": {
-        "name": "Glowmoss", "title": "Glowmoss: три в ряд в ночном саду для Android",
-        "description": "Glowmoss — игра три в ряд для Android про светящийся ночной сад. 600 уровней, фонари и лесные жители. Бесплатно, работает без интернета.",
+        "name": "Lampimoss", "title": "Lampimoss: три в ряд в ночном саду для Android",
+        "description": "Lampimoss — игра три в ряд для Android про светящийся ночной сад. 600 уровней, фонари и лесные жители. Бесплатно, работает без интернета.",
         "line": "Три в ряд в ночном саду, где снова зажигают свет",
         "lead": "Свет в лесном саду погас. Собирайте светящиеся ростки, зажигайте фонари вдоль тропинки и возвращайте жителей домой. Дорогу показывает светлячок.",
         "points": [["Сад светлеет с каждой победой", "Уровень пройден — на тропинке загорается ещё один огонёк. Пройденный путь видно сразу, стоит открыть карту."], ["600 уровней и дальше без конца", "30 глав, новые препятствия появляются до самых поздних уровней. После кампании игра собирает поля сама."], ["Четыре помощника", "Звездопад, фонарь, ветерок и вихрь выручают, когда ходов почти не осталось."]],
         "shots": ["Поле с лотосом и желудями, осталось 18 ходов", "Тропинка сада с пройденными уровнями", "Главный экран со светлячком", "Поле со льдом и лесными венками", "Другой участок ночного сада"]
       },
       "en": {
-        "name": "Glowmoss", "title": "Glowmoss: Garden Match 3 Game for Android",
-        "description": "Glowmoss is a match 3 game for Android set in a glowing night garden. 600 levels, lanterns and forest friends. Free to play and works offline.",
+        "name": "Lampimoss", "title": "Lampimoss: Garden Match 3 Game for Android",
+        "description": "Lampimoss is a match 3 game for Android set in a glowing night garden. 600 levels, lanterns and forest friends. Free to play and works offline.",
         "line": "Match 3 in a night garden that needs its light back",
         "lead": "The lights in the forest garden have gone out. Match glowing sprouts, light the lanterns along the path and bring the residents home. A firefly shows the way.",
         "points": [["Every win lights the garden", "Finish a level and one more light comes on along the path. Open the map and you see how far you have come."], ["600 levels, then no end", "30 chapters, with new obstacles arriving well into the campaign. After that the game builds new boards itself."], ["Four helpers", "Starfall, lantern, breeze and whirlwind save you when moves run low."]],

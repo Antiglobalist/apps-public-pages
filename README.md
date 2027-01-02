@@ -10,6 +10,7 @@ All games in one list, a page for each game, one privacy policy, in Russian and 
 - Game: `apps/<slug>/index.html`, `apps/<slug>/index-en.html`, pictures in `apps/<slug>/assets/`
 - Policy: `apps/privacy.html`, `apps/privacy-en.html`, texts in `tools/privacy-*.html`
 - Styles: `apps/games.css`, font Nunito (OFL) in `apps/fonts/`
+- Moved: `apps/glowmoss/` only redirects to `apps/lampimoss/`, edited by hand
 
 These pages and their part of `sitemap.xml` are generated. Edit `tools/games.json`, then run:
 

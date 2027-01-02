@@ -62,7 +62,7 @@ def head(lang, title, description, here, image, ld, css, slug=""):
     e = lambda s: escape(s, True)
     ld = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     alt = "".join(f'\n<link rel="alternate" hreflang="{l}" href="{url(k, slug)}">' for l, k in (("ru", "ru"), ("en", "en"), ("x-default", "en")))
-    ico = f"{base}apps/{slug}/assets/icon-180.png" if slug else f"{base}apps/glowmoss/assets/icon-180.png"
+    ico = f"{base}apps/{slug}/assets/icon-180.png" if slug else f"{base}apps/lampimoss/assets/icon-180.png"
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
